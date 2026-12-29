@@ -83,7 +83,7 @@ The objective of this project is to clean and preprocess the Netflix Movies and 
 
 ## Project Files
 
-- `Netflix_Data_Cleaning_and_Preprocessing.ipynb` – Google Colab notebook containing the complete Python code and outputs.
+- `Cleaning_and_Preprocessing.ipynb` – Google Colab notebook containing the complete Python code and outputs.
 - `cleaned_netflix_dataset.csv` – Final cleaned dataset.
 - `Screenshots/` – Screenshots documenting the data cleaning process and results.
 
